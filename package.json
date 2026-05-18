@@ -1,0 +1,8 @@
+{
+  "name": "webtix-ecommerce",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
